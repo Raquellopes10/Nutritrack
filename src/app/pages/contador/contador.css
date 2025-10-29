@@ -1,0 +1,80 @@
+.contador {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.2rem;
+  background-color: black;
+  border-radius: 4px;
+  padding: 0.1rem 0.3rem;
+  width: fit-content;
+}
+
+/* Botões */
+.btn {
+  background-color: white;
+  color: black;
+  font-size: 0.75rem;
+  width: 1.4rem;
+  height: 1.4rem;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+}
+
+.btn:hover {
+  background-color: #ccc;
+}
+
+/* Número */
+.numero {
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: white;
+  min-width: 1rem;
+  text-align: center;
+}
+
+
+
+/* Media Queries para telas menores (mobile) */
+@media (max-width: 480px) {
+  .contador {
+    gap: 0.3rem;
+    padding: 0.2rem;
+    width: 80%;
+  }
+
+  .btn {
+    width: 2rem;
+    height: 2rem;
+    font-size: 0.9rem;
+  }
+
+  .numero {
+    font-size: 0.9rem;
+    min-width: 1.2rem;
+  }
+}
+
+/* Media Queries para telas grandes (desktop) */
+@media (min-width: 1024px) {
+  .contador {
+    gap: 1rem;
+    padding: 0.5rem;
+  }
+
+  .btn {
+    width: 3rem;
+    height: 3rem;
+    font-size: 1.2rem;
+  }
+
+  .numero {
+    font-size: 1.2rem;
+    min-width: 2rem;
+  }
+}

@@ -1,0 +1,24 @@
+
+<app-toolbar></app-toolbar>
+
+<img src="assets/menu.png" alt="">
+<nav class="breadcrumb">
+  <a routerLink="/home"></a> <span>→</span>
+  <span>Home</span>
+</nav>
+
+<!-- Botão que abre/fecha -->
+<button class="btn-filtro" (click)="toggleFiltros()">
+  🔍 Restrições
+</button>
+
+<!-- Só mostra o componente quando a flag for true -->
+<app-filtro *ngIf="mostrarFiltros"></app-filtro>
+
+
+
+<app-categoria></app-categoria>
+
+<app-cardapio-item></app-cardapio-item>
+
+

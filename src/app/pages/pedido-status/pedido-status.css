@@ -1,0 +1,63 @@
+.stepper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 30px ;
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.circle {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: lightgray;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.circle.active {
+  background-color: green;
+}
+
+.line {
+  flex: 1;
+  height: 4px;
+  background-color: green;
+  margin: 0 20px;
+}
+
+p{
+  font-family: Poppies;
+  font-weight: bold;
+}
+
+@media (max-width: 480px) {
+  .circle {
+    width: 35px;           /* menor */
+    height: 35px;
+    font-size: 14px;        /* ícone menor */
+  }
+
+  .line {
+    margin: 0 10px;         /* menos espaçamento lateral */
+    height: 3px;            /* linha mais fina */
+  }
+
+  .stepper {
+    margin: 15px;           /* menos margem geral */
+  }
+
+  .step p {
+    font-size: 12px;        /* texto menor */
+    text-align: center;
+  }
+}

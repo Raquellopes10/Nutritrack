@@ -1,0 +1,16 @@
+.breadcrumb {
+  font-size: 14px;
+  margin: 10px 20px;
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+
+.breadcrumb a {
+  text-decoration: none;
+  color: #555;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}

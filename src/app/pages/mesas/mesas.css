@@ -1,0 +1,140 @@
+/* mesas.component.css */
+
+.titulo {
+  font-size: 1.8rem;
+  margin: 20px 0;
+  text-align: left;
+  font-weight: bold;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+.example-card {
+  background-color: #808080;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.example-card:hover {
+  background-color: #666;
+  transform: scale(1.05);
+}
+
+.numero {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: white;
+  margin: 0;
+}
+
+/* 🔹 Ajustes para telas maiores (desktop) */
+@media (min-width: 1024px) {
+  .container {
+    grid-template-columns: repeat(5, 1fr); /* força 5 mesas por linha */
+    gap: 40px; /* mais espaço entre os cards */
+  }
+
+  .example-card {
+    height: 150px; /* mesas maiores */
+  }
+
+  .numero {
+    font-size: 2rem;
+  }
+}
+
+
+
+/*modal*/
+/* Fundo escurecido do modal */
+.modal-backdrop.show {
+  opacity: 0.7;
+}
+
+/* Centralizar e dar animação suave */
+.modal.fade .modal-dialog {
+  transition: transform 0.3s ease-out;
+  transform: translateY(-30px);
+}
+
+.modal.show .modal-dialog {
+  transform: translateY(0);
+}
+
+/* Caixa do modal */
+.modal-content {
+  border-radius: 12px;
+  border: none;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Cabeçalho */
+.modal-header {
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #dee2e6;
+  border-radius: 12px 12px 0 0;
+}
+
+/* Título */
+.modal-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #000;
+  text-align: center;
+}
+
+/* Corpo */
+.modal-body {
+  font-size: 1rem;
+  color: #555;
+  padding: 1.5rem;
+}
+
+/* Rodapé */
+.modal-footer {
+  border-top: 1px solid #dee2e6;
+  padding: 1rem;
+}
+
+/* Botões */
+.modal-footer .btn {
+  border-radius: 8px;
+  padding: 0.5rem 1.2rem;
+  font-weight: 500;
+}
+
+.modal-footer .btn-primary {
+  background-color: #000;
+  border: none;
+}
+
+.modal-footer .btn-primary:hover {
+  background-color: #333;
+}
+
+.modal-footer .btn-secondary {
+  background-color: #6c757d;
+  border: none;
+}
+
+.modal-footer .btn-secondary:hover {
+  background-color: #5a6268;
+}
+
+.btn{
+  color: white;
+  font-weight: bold;
+    font-size: 1.8rem;
+}

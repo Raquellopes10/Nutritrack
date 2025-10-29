@@ -1,0 +1,6 @@
+/* app.component.css */
+:host {
+  display: block !important;
+  min-height: auto !important;
+  justify-content: flex-start !important; /* caso exista */
+}

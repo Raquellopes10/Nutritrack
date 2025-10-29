@@ -1,0 +1,199 @@
+.pedido-container {
+  width: 90%;
+  max-width: 420px; /* mobile por padrão */
+  margin: 16px auto;
+  background: #fff;
+  border: 1px solid #cfcfcf;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+  padding: 16px;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+ 
+}
+
+.titulo {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: -10px;
+  color: #000;
+}
+
+.pedido-card {
+  background: #dcdcdc;
+  border-radius: 10px;
+  height: 150px;
+  width: 100%;
+}
+
+.info-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.info-text {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.info-btn {
+  border: none;
+  background: #000;
+  color: #fff;
+  padding: 6px 16px;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.nutrientes {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.nutrientes td {
+  padding: 10px 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.adicionar {
+  width: 100%;
+  background: #000;
+  color: #fff;
+  padding: 10px;
+  border: none;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.breadcrumb {
+  font-size: 13px;
+  margin: 20px auto;
+  width: 90%;
+  max-width: 420px;
+}
+
+.breadcrumb a {
+  text-decoration: none;
+  color: #555;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+/* 📱 Responsivo - celular */
+@media (max-width: 480px) {
+.pedido-container {
+  width: calc(100% - 32px); /* 16px de cada lado */
+  max-width: 420px;
+  padding: 16px;
+  margin: 50px auto 40px;
+  box-sizing: border-box;
+}
+
+  .info-section {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .info-btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .adicionar {
+    width: 100%;
+  }
+}
+
+/* 💻 Quando for tela grande (desktop), deixa maior */
+@media (min-width: 1024px) {
+  .pedido-container {
+    max-width: 800px; /* AQUI você controla o tamanho maior no desktop */
+     margin: 50px auto 40px; /* auto centraliza */
+  }
+
+  .breadcrumb {
+    max-width: 800px;
+  }
+}
+
+.quantidade-container {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  margin: 20px 0;
+  gap: 10px;
+}
+
+.quantidade-label {
+  font-weight: bold;
+  font-family: Poppins, sans-serif;
+  font-size: 16px;
+}
+
+/* MOBILE: centraliza e empilha */
+@media (max-width: 768px) {
+  .quantidade-container {
+    justify-content: center;
+    flex-direction: initial;
+    align-items: center;
+  }
+
+  .quantidade-label {
+    font-size: 14px;
+  }
+}
+
+.prato-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #dcdcdc;
+  border-radius: 12px;
+  padding: 12px;
+  
+  margin-bottom: 20px;
+}
+
+.prato-img {
+  width: 120px;
+  height: 90px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.prato-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.prato-titulo {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+  color: #000;
+}
+
+.prato-desc {
+  font-size: 13px;
+  color: #666;
+  margin: 4px 0 8px;
+}
+
+.prato-preco {
+  font-size: 15px;
+  font-weight: bold;
+  color: #000;
+}

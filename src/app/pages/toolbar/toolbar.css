@@ -1,0 +1,22 @@
+.navbar {
+  background-color: #ffffff;
+}
+
+.nav-link {
+  font-weight: 500;
+  color: #000;
+  margin-left: 0.5rem;
+  cursor: pointer;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #000427; /* azul escuro como no seu projeto */
+  text-decoration: underline;
+}
+
+.navbar-brand span {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+

@@ -1,0 +1,18 @@
+<div class="stepper">
+  <div class="step">
+    <div class="circle" [class.active]="status === 'andamento'">
+      <i class="fas fa-clipboard-list"></i>
+    </div>
+    <p>pedido em andamento</p>
+  </div>
+
+  <div class="line"></div>
+
+  <div class="step">
+    <div class="circle" [class.active]="status === 'finalizado'">
+      <i class="fas fa-check"></i>
+    </div>
+    <p>pedido finalizado</p>
+  </div>
+</div>
+

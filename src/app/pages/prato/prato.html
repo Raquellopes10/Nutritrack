@@ -1,0 +1,43 @@
+<app-toolbar></app-toolbar>
+
+<nav class="breadcrumb">
+  <a routerLink="/">Home</a> <span>→</span>
+  <span>Pedido</span>
+</nav>
+
+<div class="pedido-container">
+  <h3 class="titulo">Informações Nutricionais</h3>
+
+  <div class="pedido-card">
+    <div class="prato-card">
+      <img [src]="" [alt]="" class="prato-img">
+
+      <div class="prato-info">
+        <h3 class="prato-titulo">teste</h3>
+        <p class="prato-desc">teste</p>
+        <span class="prato-preco">R$</span>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="info-section">
+    <p class="info-text">informação Nutricionais (Por porção média)</p>
+    <button class="info-btn">Mais Informações</button>
+  </div>
+
+  <table class="nutrientes">
+    <tr>
+      <td>Calorias</td>
+      <td>95kcal</td>
+    </tr>
+    <tr>
+      <td>Calorias</td>
+      <td>95kcal</td>
+    </tr>
+  </table>
+  <div class="quantidade-container">
+     <app-contador></app-contador>
+  </div>
+  <button class="adicionar">Adicionar</button>
+</div>

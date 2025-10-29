@@ -1,0 +1,52 @@
+<app-toolbar></app-toolbar>
+<nav class="breadcrumb">
+  <a routerLink="/">Home</a> <span>→</span>
+  <a routerLink="/prato">Pedido</a> <span>→</span>
+  <span>Conta</span>
+</nav>
+
+
+<div class="conta">
+
+    <div class="titulos">
+        <h3 class="historico">Historico de Pedidos</h3>
+       <button type="button" 
+       id="realizar"
+        class="btn btn-" 
+        data-bs-toggle="modal" 
+        data-bs-target="#exampleModal">
+  Finalizar Conta
+</button>
+    </div>
+    <div class="info-conta">
+
+        <section class="pratos"></section>
+        <section class="pratos"></section>
+        <section class="pratos"></section>
+
+    </div>
+
+    <section class="confirma"></section>
+</div>
+
+<br>
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="exampleModalLabel"></h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+      </div>
+      <div class="modal-body">
+      <strong> Para finalizar sua conta, por favor, dirija-se até o caixa.</strong>
+       <br>
+       Você pode pagar com cartão de crédito, débito ou em dinheiro.
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Entendido</button>
+      </div>
+    </div>
+  </div>
+</div>

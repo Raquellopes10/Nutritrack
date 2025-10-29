@@ -1,0 +1,20 @@
+<h2>Reserva</h2>
+<form [formGroup]="reservaForm" (ngSubmit)="finalizarReserva()" class="formulario">
+  <label>Data</label>
+  <input type="date" formControlName="data">
+
+  <label>Horário</label>
+  <input type="time" formControlName="horario">
+
+  <label>Número de pessoas</label>
+  <input type="number" formControlName="numeroPessoas">
+
+  <label>Nome</label>
+  <input type="text" formControlName="nome">
+
+  <label>Telefone</label>
+  <input type="tel" formControlName="telefone">
+
+  <button type="submit">Finalizar</button>
+  <button type="button" (click)="fechar()">Cancelar</button>
+</form>

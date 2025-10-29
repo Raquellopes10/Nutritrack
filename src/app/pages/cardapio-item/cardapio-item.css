@@ -1,0 +1,64 @@
+.example-card {
+  min-width: 220px;
+  flex: 0 0 auto;
+  scroll-snap-align: start;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  margin-left: 0 40px;
+
+}
+
+.container {
+  display: flex;
+  overflow-x: auto;
+  gap: 1.5rem;
+  scroll-snap-type: x mandatory;
+  padding: 2rem;
+  scroll-behavior: smooth;
+
+
+
+}
+
+.example-header-image {
+  background-image: url('https://material.angular.dev/assets/img/examples/shiba1.jpg');
+  background-size: cover;
+}
+
+
+
+.btn-filtro {
+  border: 1px solid #ccc;
+  background: white;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.filtros {
+  border: 1px solid #ccc;
+  padding: 12px;
+  background: #fff;
+  border-radius: 10px;
+  margin-top: 10px;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.banner {
+  width: 100%;
+  height: 300px;
+  /* ajuste a altura que quiser */
+  background-image: url("/assets/menu.png");
+  background-size: cover;
+  /* cobre toda a largura */
+  background-position: center;
+  /* centraliza o foco */
+}
+
+.categoria {
+  margin: 40px;
+  font-family: Poppies;
+  font-weight: bold;
+  font-size: 30px;
+}
